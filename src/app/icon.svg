@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="hdsFaviconGrad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F2D6B" />
+      <stop offset="55%" stop-color="#1D4ED8" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+  </defs>
+  <path d="M14 4H34L44 14V34L34 44H14L4 34V14L14 4Z" fill="url(#hdsFaviconGrad)" />
+  <path d="M16 9H32L39 16V32L32 39H16L9 32V16L16 9Z" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1" />
+  <path d="M14.5 15V33" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M14.5 24H25.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M22.5 15H26.8C31.6 15 34.5 18.4 34.5 24C34.5 29.6 31.6 33 26.8 33H22.5V15Z" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="2.8" stroke-linejoin="round" />
+  <circle cx="22.5" cy="24" r="2.2" fill="#FFFFFF" />
+</svg>
